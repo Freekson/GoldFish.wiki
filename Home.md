@@ -10,7 +10,7 @@ The root folder should contain 3 folders frontend, backend and .git
 * "routes" folder, contains main routes, file names should look like this `nameRoutes.js`
 * "utils" folder, contains middleware functions (check [Rules for naming functions](function-naming) )
 
-## Rules for naming functions{#function-naming}
+## Rules for naming functions {#function-naming}
 _Use verbs:_  
 Name functions using verbs to describe the action they perform. For example, `getUser, createOrder, updateProduct`.  
 _Use nouns:_  
