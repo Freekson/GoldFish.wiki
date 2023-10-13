@@ -8,7 +8,7 @@ The root folder should contain 3 folders frontend, backend and .git
 **In the backend folder there should be:**
 * "models" folder, contains models for database, file names should look like this `nameModel.js`
 * "routes" folder, contains main routes, file names should look like this `nameRoutes.js`
-* "utils" folder, contains middleware functions
+* "utils" folder, contains middleware functions (check [Rules for naming functions](##Rules for naming functions))
 
 ## Rules for naming functions
 _Use verbs:_  
