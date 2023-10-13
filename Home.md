@@ -11,9 +11,9 @@ The root folder should contain 3 folders frontend, backend and .git
 * "utils" folder, contains middleware functions
 
 ## Rules for naming functions
-_Use verbs:_
-Name functions using verbs to describe the action they perform. For example, `getUser, createOrder, updateProduct`.
-_Use nouns:_
-Use nouns for functions that return objects or data, `getUserInfo, getProductList`.
-_Use camel case:_
+_Use verbs:_  
+Name functions using verbs to describe the action they perform. For example, `getUser, createOrder, updateProduct`.  
+_Use nouns:_  
+Use nouns for functions that return objects or data, `getUserInfo, getProductList`.  
+_Use camel case:_  
 According to the standard, JavaScript uses camel case notation, where the first word begins with a lowercase letter and each subsequent word begins with a capital letter. For example, `getUserById, createNewOrder`.
