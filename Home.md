@@ -15,7 +15,7 @@ _The documentation will describe project configurations, project structure, code
 
 - `models` folder, contains models for database, file names should look like this `nameModel.js`
 - `routes` folder, contains main routes, file names should look like this `nameRoutes.js`
-- `utils` folder, contains middleware functions, check [Rules for naming functions](#function-naming)
+- `utils` folder, contains middleware functions, check [Rules for naming functions](#rules-for-naming-functions)
 - `node_modules` folder, cointains Node.js libraries for backend
 - `package-lock.json, packege.json`, files with Node.js dependencies
 - `index.js` main server file
@@ -51,7 +51,7 @@ npm-debug.log*
   - `favicon.ico` this file represents the site icon that is displayed in browser tabs and bookmarks.
 - `src`, this is the root directory of the application
 
-  - `utils` folder, contains frequently used functions on the site, check [Rules for naming functions](#function-naming)
+  - `utils` folder, contains frequently used functions on the site, check [Rules for naming functions](#rules-for-naming-functions)
   - `redux` folder for redux related files
     - `stateName`, folders with the names of the states that are written in them, like `cart, order, user`
       - `slice.ts` includes slice for a given state
@@ -144,8 +144,6 @@ To configure the Prettier plugin in Visual Studio Code and ensure consistent cod
 Conventions and rules for naming variables, functions, classes, files, and other elements in your code.  
 They help improve code readability, understandability, and maintainability, and provide consistency within a project and among developers.
 
-<div id="function-naming"></div>
-
 ## Rules for naming functions
 
 **Use verbs:**  
@@ -156,8 +154,6 @@ Use nouns for functions that return objects or data, `getUserInfo, getProductLis
 
 **Use camelCase:**  
 According to the standard, JavaScript uses camelCase notation, where the first word begins with a lowercase letter and each subsequent word begins with a capital letter. For example, `getUserById, createNewOrder`.
-
-<div id="components-naming"></div>
 
 ## Rules for naming components
 
@@ -175,8 +171,6 @@ Try to avoid using single-letter names like A, B, etc. unless it makes much sens
 
 **Examples of poorly named components:** `Component1 (uninformative name), userprofile (UpperCamelCase not respected), menu (too generic name)`
 
-<div id="types-naming"></div>
-
 ## Rules for naming types and interfaces
 
 **Use PascalCase:**  
@@ -188,8 +182,6 @@ It is useful to add prefixes or suffixes to type or interface names to indicate 
 **Examples of good naming for types and interfaces:** `UserType(for types), IUser (for interfaces)`
 
 **Examples of poorly named types and interfaces:** ` U (too short and uninformative), string (uninformative and conflicts with the built-in data type), userDataType (UpperCamelCase not respected)`
-
-<div id="styles-naming"></div>
 
 ## Rules for naming styles
 
@@ -210,8 +202,6 @@ For example: `button_primary, menu__item_disabled, header__logo_large`.
 
 **Exception:** States: Sometimes you can use element states instead of modifiers. States usually look like block_is-state.
 For example: `button_is-active, menu_is-open`.
-
-<div id="env-naming"></div>
 
 ## Rules for naming .env variables
 
