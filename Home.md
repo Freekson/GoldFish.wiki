@@ -1,7 +1,66 @@
-# Welcome to the Gold Fish wiki!
-
-**Gold Fish is a MERN stack application**  
 _The documentation will describe project configurations, project structure, code style rules and rules for working with branches_
+
+# Project description
+
+**Welcome to the Gold Fish wiki!**
+
+Gold Fish is a MERN stack application with TypeScript
+
+The aim of this project is to design and implement an online store that will specialize in the sale of digital games, while also offering elements of a discussion forum for the gaming community. Such a store will allow players to conveniently purchase games and at the same time participate in interactive discussions, reviews, exchange of experiences and sharing observations about individual titles.
+
+The website is designed to allow you to search, buy games, view ratings, add ratings and reviews, create an account, view your order history, write a blog, create events, admins can add products, edit them, edit events, blogs and view statistics on orders on the website
+
+The site will also have an adaptive version for all devices, which will help increase the comfort of use for users and expand the audience
+
+# Installation
+A quick introduction how to run a project and what commands you can use
+
+## How to install
+
+1. Clone the repo
+   ```sh
+   git clone https://github.com/Freekson/React-Employees.git
+   ```
+   Go to backend folder
+   ```
+   cd backend
+   ```
+3. Install NPM packages
+   ```sh
+   npm install
+   ```
+2. Go to frontend folder
+   ```
+   cd frontend
+   ```
+3. Install NPM packages
+   ```sh
+   npm install
+   ```
+4. Run backend and frontend command
+   ```sh
+   npm run dev
+   ```
+
+## Other commands
+
+- Run backend only:
+
+  ```
+  npm run server
+  ```
+- Run frontend only:
+
+  ```
+  npm start
+  ```
+- Build project:
+
+  ```
+  npm run build
+  ```
+
+  
 
 # Project structure
 
@@ -242,14 +301,14 @@ Used to integrate and test new changes before they are transferred to main.
 
 **_You need to use your isue key instead of JRA-123_**
 
-1. Create a new branch and switch to it: `git checkout -b JRA-123-<new-feature>`
-2. Add all changes to index: `git add .`
-3. Make a commit describing your changes: `git commit -m "JRA-123 <commit message>"`
-4. Push commits to your GitHub branch: `git push origin JRA-123-<new-feature>`
-5. Switch back to the develop branch: `git checkout develop`
-6. Get the latest changes from a remote repository: `git pull origin develop`
+1. Create a new branch and switch to it: ```git checkout -b JRA-123-<new-feature>```
+2. Add all changes to index: ```git add .```
+3. Make a commit describing your changes: ```git commit -m "JRA-123 <commit message>"```
+4. Push commits to your GitHub branch: ```git push origin JRA-123-<new-feature>```
+5. Switch back to the develop branch: ```git checkout develop```
+6. Get the latest changes from a remote repository: ```git pull origin develop```
 
 ## How merge branches
 
-1. Switch to the target branch (e.g. develop): `git checkout develop`
-2. Merge changes from another branch (e.g. JRA-123-new-feature): `git merge JRA-123-new-feature`
+1. Switch to the target branch (e.g. develop): ```git checkout develop```
+2. Merge changes from another branch (e.g. JRA-123-new-feature): ```git merge JRA-123-new-feature```
