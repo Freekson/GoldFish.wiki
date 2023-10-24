@@ -19,7 +19,7 @@ A quick introduction how to run a project and what commands you can use
 
 1. Clone the repo
    ```sh
-   git clone https://github.com/Freekson/React-Employees.git
+   git clone https://github.com/Freekson/GoldFish.git
    ```
    Go to backend folder
    ```
