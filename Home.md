@@ -1,4 +1,4 @@
-_The documentation will describe project configurations, project structure, code style rules and rules for working with branches_
+_The documentation will describe project configurations, project structure, code style rules, rules for working with branches, API routes and their response, functional that must be on site_
 
 # Project description
 
@@ -13,31 +13,32 @@ The website is designed to allow you to search, buy games, view ratings, add rat
 The site will also have an adaptive version for all devices, which will help increase the comfort of use for users and expand the audience
 
 # Installation
+
 A quick introduction how to run a project and what commands you can use
 
 ## How to install
 
 1. Clone the repo
    ```sh
-   git clone https://github.com/Freekson/GoldFish.git
+   git clone https://github.com/Freekson/React-Employees.git
    ```
    Go to backend folder
    ```
    cd backend
    ```
-3. Install NPM packages
+2. Install NPM packages
    ```sh
    npm install
    ```
-2. Go to frontend folder
+3. Go to frontend folder
    ```
    cd frontend
    ```
-3. Install NPM packages
+4. Install NPM packages
    ```sh
    npm install
    ```
-4. Run backend and frontend command
+5. Run backend and frontend command
    ```sh
    npm run dev
    ```
@@ -49,18 +50,18 @@ A quick introduction how to run a project and what commands you can use
   ```
   npm run server
   ```
+
 - Run frontend only:
 
   ```
   npm start
   ```
+
 - Build project:
 
   ```
   npm run build
   ```
-
-  
 
 # Project structure
 
@@ -246,7 +247,7 @@ It is useful to add prefixes or suffixes to type or interface names to indicate 
 
 **The project will use the BEM methodology**
 
-When using the BEM (Block-Element-Modifier) methodology for CSS and SCSS, following certain class naming conventions is important to ensure your code is structured and maintainable.
+> When using the BEM (Block-Element-Modifier) methodology for CSS and SCSS, following certain class naming conventions is important to ensure your code is structured and maintainable.
 
 Here are the basic rules for class names in SCSS in the BEM methodology:
 
@@ -284,8 +285,8 @@ DEBUG_MODE=true
 
 # Rules for working with branches
 
-The project will have 2 main branches, main and develop (they are described below)  
-You need to use your issue key (you can find it in your Jira issue), in this project issue key will start from `GLF-`
+> The project will have 2 main branches, main and develop (they are described below)  
+> You need to use your issue key (you can find it in your Jira issue), in this project issue key will start from `GLF-`
 
 **Main**  
 This is the master branch that contains the stable and released version of the application or project.  
@@ -301,14 +302,45 @@ Used to integrate and test new changes before they are transferred to main.
 
 **_You need to use your isue key instead of JRA-123_**
 
-1. Create a new branch and switch to it: ```git checkout -b JRA-123-<new-feature>```
-2. Add all changes to index: ```git add .```
-3. Make a commit describing your changes: ```git commit -m "JRA-123 <commit message>"```
-4. Push commits to your GitHub branch: ```git push origin JRA-123-<new-feature>```
-5. Switch back to the develop branch: ```git checkout develop```
-6. Get the latest changes from a remote repository: ```git pull origin develop```
+1. Create a new branch and switch to it: `git checkout -b JRA-123-<new-feature>`
+2. Add all changes to index: `git add .`
+3. Make a commit describing your changes: `git commit -m "JRA-123 <commit message>"`
+4. Push commits to your GitHub branch: `git push origin JRA-123-<new-feature>`
+5. Switch back to the develop branch: `git checkout develop`
+6. Get the latest changes from a remote repository: `git pull origin develop`
 
 ## How merge branches
 
-1. Switch to the target branch (e.g. develop): ```git checkout develop```
-2. Merge changes from another branch (e.g. JRA-123-new-feature): ```git merge JRA-123-new-feature```
+1. Switch to the target branch (e.g. develop): `git checkout develop`
+2. Merge changes from another branch (e.g. JRA-123-new-feature): `git merge JRA-123-new-feature`
+
+# Functionality that should be on the site
+
+- Mobile version
+- 15+ different pages
+- Filtering by category, price, publisher, date, rewies, discounts and by key words
+- Register and login with JWT
+- Add products to cart, edit quantity in cart
+- Order placement
+- Order payment by PayPal
+- Promocodes for active users
+- User page with loyalty program
+- Users can see their orders status in profile
+- Users can edit their data
+- Users can register for event
+- Users can add products for their whishlist
+- Authors can write blogs and create events
+- Admins can see all users data, and edit it
+- Admins can delete blogs and events
+- Admins can confirm order delivery for users
+- Admins can add new products to DB
+- Admins can give users author status
+- Main admin can give users admin status, and delete it
+
+# API routes and their response
+
+### Games
+
+**GET** `http://localhost:5000/api/games`, returns all games and their count  
+**GET** `http://localhost:5000/api/games/:id`, returns game by ID  
+**GET** `http://localhost:5000/api/games/discounted`, returns all discounted games and their count
