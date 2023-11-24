@@ -1,3 +1,22 @@
+# Frontend commands
+
+1. Run backend and frontend command
+   ```sh
+   npm run dev
+   ```
+2. Run test
+   ```sh
+   npm test
+   ```
+3. Run frontend only
+   ```sh
+   npm start
+   ```
+4. Build project
+   ```sh
+   npm run build
+   ```
+   
 # Frontend structure
 
 - `public` this is a directory that contains static files that are publicly available on a web server
@@ -10,7 +29,7 @@
   - `redux` folder for redux related files
     - `stateName`, folders with the names of the states that are written in them, like `cart, order, user`
       - `slice.ts` includes slice for a given state
-      - `types.ts` include types for a given state
+      - `types.ts` incluse types for a given state
     - `store.ts` file that creates and configures the Redux Store, combining all the reducers and applying middleware if necessary
   - `pages`, this is where the page components of your application are placed
     - `NamePage` names of folders must be in PascalCase and ends with word Page, for example `HomePage, ProfilePage`
@@ -22,7 +41,7 @@
       - `Name.module.scss` styled component file, name must be the same as in main folder
   - `@types` used to store TypeScript type declaration files
 
-    - `assets.d.ts` should look like this:
+    - `assets.d.ts` should looks like this:
 
     ```
     declare module "*.svg" {
@@ -46,7 +65,7 @@
   - `types.ts`, file with common types for application
 
 - `build` this is the directory where the generated and optimized files of project are located after the build process
-- `node_modules` folder, contains Node.js libraries for frontend
+- `node_modules` folder, cointains Node.js libraries for frontend
 - `package-lock.json, packege.json`, files with Node.js dependencies
 - `.gitignore` should look the same as in the backend
 - `tsconfig.json`, TypeScript configuration file, should look like this:
@@ -74,22 +93,3 @@
 }
 
 ```
-
-# Frontend commands
-
-1. Run backend and frontend command
-   ```sh
-   npm run dev
-   ```
-2. Run test
-   ```sh
-   npm test
-   ```
-3. Run frontend only
-   ```sh
-   npm start
-   ```
-4. Build project
-   ```sh
-   npm run build
-   ```
