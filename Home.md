@@ -30,7 +30,7 @@ A quick introduction how to run a project and what commands you can use
    ```
 3. Go to frontend folder
    ```
-   cd frontend
+   cd ../frontend
    ```
 4. Install NPM packages
    ```sh
